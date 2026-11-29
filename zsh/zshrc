@@ -4,6 +4,9 @@ typeset -U path cdpath fpath manpath
 # Add Homebrew to path (must be before compinit so its completions are found)
 export PATH="/opt/homebrew/bin:$PATH"
 
+# Add Nix profile to path (before anything that needs nix-installed tools, e.g. starship)
+export PATH="$HOME/.nix-profile/bin:$PATH"
+
 # Reevaluate the prompt string each time it's displaying a prompt
 setopt prompt_subst
 if command -v brew &>/dev/null; then
@@ -66,9 +69,6 @@ if command -v fzf >/dev/null; then
         source ~/.fzf.zsh
     fi
 fi
-
-# Add Nix profile to path
-export PATH="$HOME/.nix-profile/bin:$PATH"
 
 
 # So many linux things want this variable that isnt set on darwin systems
