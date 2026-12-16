@@ -28,9 +28,6 @@ vim.o.smartcase = true
 vim.o.updatetime = 250
 vim.wo.signcolumn = "yes"
 
--- Set colorscheme (wrapped in pcall to avoid errors if not installed yet)
-pcall(vim.cmd.colorscheme, "catppuccin")
-
 vim.opt.clipboard = "unnamedplus"
 
 -- Set completeopt to have a better completion experience
