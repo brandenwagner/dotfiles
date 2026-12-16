@@ -10,6 +10,9 @@ Host astraeus 167.71.87.251
 Host poseidon poseidon.local
   HostName poseidon.local
   User branden
+  IdentityFile ~/.ssh/ares-poseidon.pub
+  IdentitiesOnly yes
+  ForwardAgent yes
   ControlMaster auto
   ControlPath ~/.ssh/cm-%r@%h:%p
   ControlPersist 10m
@@ -28,6 +31,9 @@ Host tailscale-jump
 Host poseidon-tailscale
   Hostname poseidon.local
   User branden
+  IdentityFile ~/.ssh/ares-poseidon.pub
+  IdentitiesOnly yes
+  ForwardAgent yes
   ProxyJump tailscale-jump
   ControlMaster auto
   ControlPath ~/.ssh/cm-%r@%h:%p
