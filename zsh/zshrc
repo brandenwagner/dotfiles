@@ -39,6 +39,13 @@ bindkey '^j' down-line-or-search
 # Starship Prompt
 export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 export LANG=en_US.UTF-8
+
+# SSH agent: herdr injects its own SSH_AUTH_SOCK into panes; use 1Password's agent instead.
+_op_agent_sock="$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+if [[ -S "$_op_agent_sock" && ( -z "$SSH_AUTH_SOCK" || "$SSH_AUTH_SOCK" == *herdr* ) ]]; then
+    export SSH_AUTH_SOCK="$_op_agent_sock"
+fi
+unset _op_agent_sock
 eval "$(starship init zsh)"
 
 # Setup Zoxide

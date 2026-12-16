@@ -1,5 +1,5 @@
 format = "$username$hostname$directory$cmd_duration$python$fill$git_branch$git_state$git_status$line_break$character"
-palette = "catppuccin_mocha"
+palette = "sealing_wax"                 # was "catppuccin_mocha" (kept below)
 
 [aws]
 style = "bold peach"
@@ -60,3 +60,33 @@ yellow = "#f9e2af"
 [username]
 format = "[$user]($style) on "
 style_user = "bold mauve"
+
+# Sealing Wax — Pure Intellect palette, matching the Ghostty, Zed and tmux themes.
+# Same color names as catppuccin_mocha, so every style above maps across.
+[palettes.sealing_wax]
+base = "#1e1b16"
+mantle = "#161310"
+crust = "#110f0c"
+surface0 = "#262219"
+surface1 = "#3a3328"
+surface2 = "#4a4030"
+overlay0 = "#5e5648"
+overlay1 = "#8c7f69"
+overlay2 = "#a89a82"
+subtext0 = "#c7bca0"
+subtext1 = "#dcd3bc"
+text = "#f1ebdb"           # prompt character
+lavender = "#c9756e"       # directory: oxblood
+pink = "#b89757"           # git branch: brass
+red = "#e3a39d"            # git status, error prompt: oxblood-light
+maroon = "#c7bca0"         # hostname
+mauve = "#a87f93"          # username
+yellow = "#d4b679"         # command duration
+peach = "#d4b679"          # aws
+green = "#6fa06f"
+teal = "#7fa39b"
+sky = "#a3c2bb"
+sapphire = "#a5b6c8"
+blue = "#8197ab"
+flamingo = "#e3a39d"
+rosewater = "#c7bca0"

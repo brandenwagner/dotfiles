@@ -1,0 +1,37 @@
+# Sealing Wax — Ghostty theme
+# From the Pure Intellect design system's Night theme.
+# Warm paper-dark ground, inked text, oxblood accent.
+# Install: copy this file to ~/.config/ghostty/themes/
+# then add to ~/.config/ghostty/config:  theme = Sealing Wax
+
+background = #1e1b16
+foreground = #dcd3bc
+
+cursor-color = #c9756e
+cursor-text = #1e1b16
+
+selection-background = #4a2a26
+selection-foreground = #f1ebdb
+
+# Normal: paper-deep, oxblood, success, brass, slate, mauve, sage, ink-secondary
+palette = 0=#161310
+palette = 1=#c9756e
+palette = 2=#6fa06f
+palette = 3=#b89757
+palette = 4=#8197ab
+palette = 5=#a87f93
+palette = 6=#7fa39b
+palette = 7=#c7bca0
+
+# Bright: taupe-light, oxblood-light, then lifted tints, ink
+palette = 8=#8c7f69
+palette = 9=#e3a39d
+palette = 10=#93bc8f
+palette = 11=#d4b679
+palette = 12=#a5b6c8
+palette = 13=#c9a0b3
+palette = 14=#a3c2bb
+palette = 15=#f1ebdb
+
+# Optional, to match the brand fonts (install IBM Plex Mono first):
+# font-family = IBM Plex Mono

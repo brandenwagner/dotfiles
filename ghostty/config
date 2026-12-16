@@ -6,8 +6,10 @@ font-family = JetBrains Mono
 font-size = 13
 
 # Theme and Colors
-theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+# theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+theme = Sealing Wax
 background-opacity = 0.95
+macos-icon = chalkboard
 
 # Window Settings
 window-padding-x = 10
